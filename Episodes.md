@@ -1,13 +1,13 @@
 # Series I: [[Frontiers of Eberron]]
-1. [[Old Wounds]]
-2. [[Bad Roads]]
-3. [[Red Brands]]
-4. [[Curtain Call]]
-5. [[Family Business]]
-6. [[Finders Keepers, Part I]]
-7. [[Finders Keepers, Part II]]
-8. [[Buried Treasure]]
-9. ???
-10. ???
-11. ???
-12. ???
+## [[Episode 101 - Old Wounds]]
+## [[Episode 102 - Bad Roads]]
+## [[Episode 103 - Red Brands]]
+## [[Episode 104 - Curtain Call]]
+## [[Episode 105 - Family Business]]
+## [[Episode 106 - Finders Keepers, Part I]]
+## [[Episode 107 - Finders Keepers, Part II]]
+## [[Episode 108 - Buried Treasure]]
+## Episode 102 - ???
+## Episode 102 - ???
+## Episode 102 - ???
+## Episode 102 - ???
