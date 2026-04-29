@@ -1,3 +1,9 @@
+---
+title: Finders Keepers, Part I
+subtitle: Episode 106
+tags: [ episodes ]
+---
+
 The sixth [[Episodes|episode]] of series I, [[Frontiers of Eberron]].
 
 # Summary

@@ -1,3 +1,9 @@
+---
+title: Bad Roads
+subtitle: Episode 102
+tags: [ episodes ]
+---
+
 The second [[Episodes|episode]] of series I, [[Frontiers of Eberron]].
 
 # Summary

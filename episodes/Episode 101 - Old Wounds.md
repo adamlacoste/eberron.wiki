@@ -1,3 +1,9 @@
+---
+title: Old Wounds
+subtitle: Episode 101
+tags: [ episodes ]
+---
+
 The first [[Episodes|episode]] of series I, [[Frontiers of Eberron]].
 
 # Summary

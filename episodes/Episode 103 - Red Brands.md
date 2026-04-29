@@ -1,3 +1,9 @@
+---
+title: Red Brands
+subtitle: Episode 103
+tags: [ episodes ]
+---
+
 The third [[Episodes|episode]] of series I, [[Frontiers of Eberron]].
 
 # Summary

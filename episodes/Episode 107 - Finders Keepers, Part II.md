@@ -1,3 +1,9 @@
+---
+title: Finders Keepers, Part II
+subtitle: Episode 107
+tags: [ episodes ]
+---
+
 The seventh [[Episodes|episode]] of series I, [[Frontiers of Eberron]].
 
 # Summary
