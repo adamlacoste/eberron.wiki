@@ -1,11 +1,3 @@
----
-title: Organizations
-layout:
-  - type: header
-    text: Organizations
-tags: [ orgs ]
----
-
 # Companies & Corporations
 * [[Delver & Sons]]
 * [[House Phiarlan]]

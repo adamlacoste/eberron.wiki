@@ -1,11 +1,3 @@
----
-title: Things
-layout:
-  - type: header
-    text: Things
-tags: [things]
----
-
 # Documents
 * [[Diary of Max Murlock]]
 
@@ -16,4 +8,5 @@ tags: [things]
 * [[Spellforge]]
 
 # Technology
+* [[Nimblewrights]]
 * [[Nimblewright Detector]]

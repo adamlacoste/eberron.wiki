@@ -1,11 +1,3 @@
----
-title: People
-layout:
-  - type: header
-    text: People
-tags: [ people ]
----
-
 # Main Characters
 * [[Daegon]]
 * [[Frantz]]

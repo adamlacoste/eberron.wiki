@@ -1,12 +1,3 @@
----
-title: Places
-layout:
-  - type: header
-    text: Places
-tags: [places]
----
-
-
 # [[Khorvaire]]
 ## [[Breland]]
 ### [[Moonwatch]]

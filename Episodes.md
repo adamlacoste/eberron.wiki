@@ -1,12 +1,4 @@
----
-title: Episodes
-layout:
-  - type: header
-    text: Episodes
-tags: [episodes]
----
-
-# Series I
+# Series I: [[Frontiers of Eberron]]
 1. [[Old Wounds]]
 2. [[Bad Roads]]
 3. [[Red Brands]]
