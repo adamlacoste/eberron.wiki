@@ -1,0 +1,3 @@
+GitHub's wiki software appears to reverse the [documented](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content#adding-links) order of params when parsing MediaWiki wikilink syntax with a pipe (`|`) delimiter.  The order of params should be `[[Nameofwikipage|Link Text]]`, but in practice these positions appear to be reversed, such that they display the wrong text and link to the wrong page.
+
+Demonstration: [[Nameofwikipage|Link Text]] <-- should say "Link Text"
