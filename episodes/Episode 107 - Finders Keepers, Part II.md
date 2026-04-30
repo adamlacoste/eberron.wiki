@@ -4,7 +4,7 @@ subtitle: Episode 107
 tags: [ episodes ]
 ---
 
-The seventh [[Episodes|episode]] of series I, [[Frontiers of Eberron]].
+The seventh episode of series I.
 
 # Summary
 

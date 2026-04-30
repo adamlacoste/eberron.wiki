@@ -1,5 +1,14 @@
 # Categories
+
+## Characters
+* [[Main Characters]]
+* [[Non-Player Characters]]
+
+## Setting
 * [[Organizations]]
-* [[People]]
 * [[Places]]
 * [[Things]]
+
+## Story
+* [[Campaigns]]
+* [[Subplots]]

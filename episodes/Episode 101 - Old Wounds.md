@@ -4,7 +4,7 @@ subtitle: Episode 101
 tags: [ episodes ]
 ---
 
-The first [[Episodes|episode]] of series I, [[Frontiers of Eberron]].
+The first episode of series I.
 
 # Summary
 

@@ -4,7 +4,7 @@ subtitle: Episode 102
 tags: [ episodes ]
 ---
 
-The second [[Episodes|episode]] of series I, [[Frontiers of Eberron]].
+The second episode of series I.
 
 # Summary
 

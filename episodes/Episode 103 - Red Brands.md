@@ -4,7 +4,7 @@ subtitle: Episode 103
 tags: [ episodes ]
 ---
 
-The third [[Episodes|episode]] of series I, [[Frontiers of Eberron]].
+The third episode of series I.
 
 # Summary
 

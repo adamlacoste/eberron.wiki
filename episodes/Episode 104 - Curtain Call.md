@@ -4,7 +4,7 @@ subtitle: Episode 104
 tags: [ episodes ]
 ---
 
-The fourth [[Episodes|episode]] of series I, [[Frontiers of Eberron]].
+The fourth episode of series I.
 
 # Summary
 

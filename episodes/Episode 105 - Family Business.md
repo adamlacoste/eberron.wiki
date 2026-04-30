@@ -4,7 +4,7 @@ subtitle: Episode 105
 tags: [ episodes ]
 ---
 
-The fifth [[Episodes|episode]] of series I, [[Frontiers of Eberron]].
+The fifth episode of series I.
 
 # Summary
 

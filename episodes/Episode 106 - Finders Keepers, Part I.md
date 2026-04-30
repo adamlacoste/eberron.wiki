@@ -4,7 +4,7 @@ subtitle: Episode 106
 tags: [ episodes ]
 ---
 
-The sixth [[Episodes|episode]] of series I, [[Frontiers of Eberron]].
+The sixth episode of series I.
 
 # Summary
 
